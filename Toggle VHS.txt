@@ -1,0 +1,14 @@
+Value 1: [Speed Multiplier]
+  * Number setting altering internal simplex noise animation clocks.
+  * Higher values speed up screen tearing glitches; lower values slow them down.
+  * Default Fallback: 1.0
+  * Example: 1.3
+
+Value 2: [Action], [Target Camera] (supports commas or spaces)
+  * Action Keywords: "on" or "off"
+  * Camera Targets:  "game", "hud", or "both"
+  * Examples:
+      - on,game
+      - off,both
+      - on hud
+      - off game

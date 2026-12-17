@@ -1,0 +1,13 @@
+Value 1: [Speed Multiplier]
+  * Decimal number altering how fast the video tracking lines scroll and warp.
+  * Default Fallback: 1.0
+  * Example: 1.4
+
+Value 2: [Action], [Target Camera] (supports commas or spaces)
+  * Action Keywords: "on" or "off"
+  * Camera Targets:  "game", "hud", or "both"
+  * Examples:
+      - on,game
+      - off,both
+      - on hud
+      - off game

@@ -1,0 +1,28 @@
+DESCRIPTION:
+Toggles a retro VCR/VHS distortion, noise, and scanline effect dynamically mid-song with smooth local time tracking to prevent floating-point desync or blackouts. Includes a configuration option to enable or disable the CRT screen bend effect.
+
+--------------------------------------------------
+ CONFIGURATION (Inside the Lua Script):
+--------------------------------------------------
+* local enableBend = true 
+  - Set to `true` to keep the classic TV forward-curved screen distortion.
+  - Set to `false` for a completely flat screen while keeping the VCR lines and noise.
+
+--------------------------------------------------
+ EVENT USAGE:
+--------------------------------------------------
+- Value 1 (Speed Multiplier):
+  * Controls the speed of the VCR static, tracking lines, and time animations.
+  * Examples: `1.0` (normal speed), `0.5` (slow motion), `2.0` (fast).
+  * Leave blank (`""`) to default to `1.0`.
+
+- Value 2 (Actions & Cameras):
+  * Supports both comma-separated (`on,game`) and space-separated (`on game`) formats.
+  * Keywords:
+    - State: `on`, `true`, `1`, `off`, `false`, `0`
+    - Target: `game`, `hud`, `both`
+  * Examples:
+    - `on game` -> Turns the VCR effect ON for the game camera.
+    - `off hud` -> Turns the VCR effect OFF for the HUD camera.
+    - `on, both` -> Turns the VCR effect ON for both cameras.
+    - Leave blank (`""`) -> Toggles both cameras on/off alternately.

@@ -1,0 +1,14 @@
+Value 1: [Strength Multiplier], [Lazy Noise Offset]
+  * Adjusts the overall intensity of your screen static grain elements.
+  * Leave blank for default visibility settings.
+  * Example (Default Intensity): 1.0, 0.0
+  * Example (Heavy Noise Overflow): 2.5, 0.2
+
+Value 2: [Action], [Target Camera] (supports commas or spaces)
+  * Action Keywords: "on" or "off"
+  * Camera Targets:  "game", "hud", or "both"
+  * Examples:
+      - on,game
+      - off,both
+      - on hud
+      - off game

@@ -1,0 +1,13 @@
+Value 1: [Intensity], [Timescale], [Scale]
+  * Intensity: Decimal from 0.1 (light drizzle) to 1.0 (heavy downpour).
+  * Timescale: Falling animation speed clock modifier.
+  * Scale: Rain size/spread scale factor (default: 1.0).
+  * Default Fallback: 0.5, 1.0, 1.0
+  * Example: 0.7, 1.5, 1.0
+
+Value 2: [Action] [Target Camera]
+  * Action Keywords: "on" or "off"
+  * Camera Targets:  "game", "hud", or "both"
+  * Note: Leave Value 2 blank if you only want to update the parameters (Intensity/Timescale/Scale) on the fly without toggling the rain state.
+  * Example: on both
+  * Example: off game
